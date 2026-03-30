@@ -8,8 +8,6 @@
   - [Componentes](https://react.dev/learn/your-first-component),
   - [JSX](https://react.dev/learn/writing-markup-with-jsx)
   - [props](https://react.dev/learn/passing-props-to-a-component)
-  - [state](https://react.dev/learn/managing-state)
-  - [Tratando eventos](https://react.dev/learn/responding-to-events)
 
 ## Aplicativo Tic-Tac-Toe (jogo da velha)
 
